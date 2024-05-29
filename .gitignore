@@ -1,0 +1,7 @@
+**/cargo.lock
+*./cargo.lock
+
+*././cargo.lock
+.env
+.env.*
+!.env.sample
